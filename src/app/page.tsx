@@ -135,9 +135,8 @@ function FaqItem({
         )}
       </button>
       <div
-        className={`overflow-hidden transition-all duration-300 ${
-          open ? "max-h-96 mt-3" : "max-h-0"
-        }`}
+        className={`overflow-hidden transition-all duration-300 ${open ? "max-h-96 mt-3" : "max-h-0"
+          }`}
       >
         <p className="text-base text-ink-mute leading-relaxed">{answer}</p>
       </div>
@@ -194,17 +193,16 @@ export default function LandingPage() {
     <div className="min-h-screen bg-paper text-ink antialiased font-sans">
       {/* ───── NAV ───── */}
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
             ? "bg-paper/90 backdrop-blur-md border-b border-paper-dark"
             : "bg-transparent"
-        }`}
+          }`}
       >
-        <nav className="max-w-6xl mx-auto px-6 lg:px-8">
+        <nav className="max-w-6xl mx-auto px-6 lg:px-1">
           <div className="flex items-center justify-between h-16">
             <a href="/" className="flex items-center gap-4">
               <img
-                src="/Logo.png"
+                src="/favicon.png"
                 alt={APP_NAME}
                 className="h-10 w-auto rounded-md"
               />
@@ -563,8 +561,16 @@ export default function LandingPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <img src="/Logo.png" alt={APP_NAME} className="h-10 w-auto rounded brightness-0 invert" />
-                <span className="text-lg font-semibold tracking-tight text-white">{APP_NAME}</span>
+                <a href="/" className="flex items-center gap-4">
+                  <img
+                    src="/favicon.png"
+                    alt={APP_NAME}
+                    className="h-10 w-auto rounded-md"
+                  />
+                  <span className="text-base font-semibold text-white tracking-tight text-ink">
+                    {APP_NAME}
+                  </span>
+                </a>
               </div>
               <p className="text-base text-white/50 leading-relaxed max-w-xs">
                 The instant landing page platform for Nepali businesses. Text and go live in seconds.
